@@ -1,6 +1,6 @@
 ## Tech Stack
 
-This project is built on a modern, scalable, cloud-native architecture designed for enterprise HR operations, high data security, and automated background processing.
+WorkhavenHR is built on a modern, scalable, cloud-native architecture designed for enterprise HR operations, high data security, and automated background processing.
 
 ### Core Backend
 * **Language:** Java 25 (LTS)
